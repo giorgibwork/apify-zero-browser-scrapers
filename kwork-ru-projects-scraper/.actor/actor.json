@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "kwork-ru-projects-scraper",
+  "title": "Kwork.ru Projects & Budgets Scraper (RU/EN)",
+  "description": "Fast, zero-browser Kwork.ru freelance projects & budgets scraper with clean Russian UTF-8 support. Extracts title, description, RUB budgets, offers, views, buyer orders & direct URL for n8n/Telegram alerts.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 180,
+    "memoryMbytes": 256
+  },
+  "output": "./output_schema.json"
+}

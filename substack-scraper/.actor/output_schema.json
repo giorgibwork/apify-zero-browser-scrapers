@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Substack Scraper Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Extracted Substack Items",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

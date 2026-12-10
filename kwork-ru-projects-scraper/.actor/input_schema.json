@@ -1,0 +1,58 @@
+{
+  "title": "Kwork.ru Projects & Budgets Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "Kwork Projects Exchange URLs",
+      "type": "array",
+      "description": "One or more Kwork.ru (or Kwork.com) project exchange URLs. Category c=41 is Scripts & Bots / Scraping / IT.",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://kwork.ru/projects?c=41"
+        }
+      ],
+      "default": [
+        {
+          "url": "https://kwork.ru/projects?c=41"
+        }
+      ]
+    },
+    "maxItems": {
+      "title": "Max Projects to Extract",
+      "type": "integer",
+      "description": "Maximum number of live buyer projects to return.",
+      "default": 5,
+      "prefill": 5,
+      "minimum": 1,
+      "maximum": 2000
+    },
+    "minBudgetRub": {
+      "title": "Minimum Budget (RUB)",
+      "type": "integer",
+      "description": "Optional minimum budget filter in RUB (e.g. 5000). Set 0 to return all projects.",
+      "default": 0,
+      "minimum": 0
+    },
+    "keyword": {
+      "title": "Keyword Filter (RU or EN)",
+      "type": "string",
+      "description": "Optional case-insensitive substring match against project title and description (e.g. '\u043f\u0430\u0440\u0441\u0435\u0440', '\u0431\u043e\u0442', '\u0441\u0430\u0439\u0442').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration (Optional)",
+      "type": "object",
+      "description": "Not required for standard runs. Optionally enable Apify Proxy for high-frequency polling.",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      }
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}

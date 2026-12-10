@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "uk-companies-house-scraper",
+  "title": "UK Companies House Scraper",
+  "description": "Zero-browser UK Companies House scraper: search by keyword, extract company number, status, type, SIC, address, incorporation date & active directors. No API key. For KYB, lead gen, Clay, n8n & Make.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 180,
+    "memoryMbytes": 256
+  },
+  "output": "./output_schema.json"
+}

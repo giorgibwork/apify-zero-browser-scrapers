@@ -1,0 +1,65 @@
+{
+  "title": "Substack Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "Extraction Mode",
+      "type": "string",
+      "description": "'archive' scrapes posts from specific Substack publications; 'search' discovers publications matching a keyword.",
+      "enum": [
+        "archive",
+        "search"
+      ],
+      "default": "archive",
+      "editor": "select"
+    },
+    "publicationUrls": {
+      "title": "Substack Publication URLs (Archive Mode)",
+      "type": "array",
+      "description": "Substack domains, custom domains, or subdomains (e.g. https://www.lennysnewsletter.com or pragmatically).",
+      "editor": "stringList",
+      "default": [
+        "https://www.lennysnewsletter.com"
+      ],
+      "prefill": [
+        "https://www.lennysnewsletter.com"
+      ]
+    },
+    "searchQuery": {
+      "title": "Search Keyword (Search Mode)",
+      "type": "string",
+      "description": "Keyword to discover Substack newsletters when mode='search'.",
+      "editor": "textfield",
+      "default": "ai"
+    },
+    "sort": {
+      "title": "Archive Sort Order",
+      "type": "string",
+      "enum": [
+        "new",
+        "top"
+      ],
+      "default": "new",
+      "editor": "select",
+      "description": "Order to fetch archive posts ('new' for latest, 'top' for most popular)."
+    },
+    "maxItems": {
+      "title": "Max Results",
+      "type": "integer",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 5000,
+      "description": "Maximum number of posts or publications to extract."
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration",
+      "type": "object",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      },
+      "description": "Optional proxy settings (usually not required)."
+    }
+  }
+}

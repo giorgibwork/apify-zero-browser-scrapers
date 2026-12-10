@@ -1,0 +1,50 @@
+{
+  "title": "UK Companies House Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "queries": {
+      "title": "Search Queries",
+      "type": "array",
+      "description": "One or more Companies House search keywords (e.g. 'dental clinic', 'plumbing london', 'software consultancy'). Results are de-duplicated by company number.",
+      "editor": "stringList",
+      "items": {
+        "type": "string"
+      },
+      "prefill": [
+        "dental clinic"
+      ],
+      "default": [
+        "dental clinic"
+      ]
+    },
+    "maxItems": {
+      "title": "Max Companies to Extract",
+      "type": "integer",
+      "description": "Maximum number of company records to return.",
+      "default": 5,
+      "prefill": 5,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "includeOfficers": {
+      "title": "Include Officers (Active Directors)",
+      "type": "boolean",
+      "description": "Fetch each company's officers page and extract up to 5 active officer/director names plus the total officer count.",
+      "editor": "checkbox",
+      "default": true,
+      "prefill": true
+    },
+    "activeOnly": {
+      "title": "Active Companies Only",
+      "type": "boolean",
+      "description": "Only return companies whose Companies House status is Active (drops dissolved / in liquidation etc.).",
+      "editor": "checkbox",
+      "default": false,
+      "prefill": false
+    }
+  },
+  "required": [
+    "queries"
+  ]
+}

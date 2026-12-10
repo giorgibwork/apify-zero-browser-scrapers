@@ -1,0 +1,113 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Website Bug Audits Overview",
+      "transformation": {
+        "fields": [
+          "inputUrl",
+          "finalUrl",
+          "domain",
+          "httpStatus",
+          "sslStatus",
+          "ttfbMs",
+          "pageTitle",
+          "bugScore",
+          "bugsCount",
+          "issuesSummary",
+          "phpVersion",
+          "copyrightYear",
+          "email",
+          "phone",
+          "instagram",
+          "whatsapp",
+          "linkedin",
+          "salesHook",
+          "auditedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "inputUrl": {
+            "label": "Input URL",
+            "format": "link"
+          },
+          "finalUrl": {
+            "label": "Final URL",
+            "format": "link"
+          },
+          "domain": {
+            "label": "Domain",
+            "format": "text"
+          },
+          "httpStatus": {
+            "label": "HTTP Status",
+            "format": "number"
+          },
+          "sslStatus": {
+            "label": "SSL Status",
+            "format": "text"
+          },
+          "ttfbMs": {
+            "label": "TTFB (ms)",
+            "format": "number"
+          },
+          "pageTitle": {
+            "label": "Page Title",
+            "format": "text"
+          },
+          "bugScore": {
+            "label": "Bug Score",
+            "format": "number"
+          },
+          "bugsCount": {
+            "label": "Bugs Count",
+            "format": "number"
+          },
+          "issuesSummary": {
+            "label": "Issues",
+            "format": "text"
+          },
+          "phpVersion": {
+            "label": "PHP Version",
+            "format": "text"
+          },
+          "copyrightYear": {
+            "label": "Copyright Year",
+            "format": "number"
+          },
+          "email": {
+            "label": "Email",
+            "format": "text"
+          },
+          "phone": {
+            "label": "Phone",
+            "format": "text"
+          },
+          "instagram": {
+            "label": "Instagram",
+            "format": "link"
+          },
+          "whatsapp": {
+            "label": "WhatsApp",
+            "format": "link"
+          },
+          "linkedin": {
+            "label": "LinkedIn",
+            "format": "link"
+          },
+          "salesHook": {
+            "label": "Sales Hook",
+            "format": "text"
+          },
+          "auditedAt": {
+            "label": "Audited At",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

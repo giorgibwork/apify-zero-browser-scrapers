@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Shopify Products Overview",
+      "transformation": {
+        "fields": [
+          "store",
+          "title",
+          "vendor",
+          "productType",
+          "priceMin",
+          "compareAtPriceMin",
+          "discountPercent",
+          "inStock",
+          "variantCount",
+          "productUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "store": {
+            "label": "Store",
+            "format": "text"
+          },
+          "title": {
+            "label": "Product",
+            "format": "text"
+          },
+          "vendor": {
+            "label": "Vendor",
+            "format": "text"
+          },
+          "productType": {
+            "label": "Type",
+            "format": "text"
+          },
+          "priceMin": {
+            "label": "Price",
+            "format": "number"
+          },
+          "compareAtPriceMin": {
+            "label": "Compare At",
+            "format": "number"
+          },
+          "discountPercent": {
+            "label": "Discount %",
+            "format": "number"
+          },
+          "inStock": {
+            "label": "In Stock",
+            "format": "boolean"
+          },
+          "variantCount": {
+            "label": "Variants",
+            "format": "number"
+          },
+          "productUrl": {
+            "label": "URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

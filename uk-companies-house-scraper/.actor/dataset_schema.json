@@ -1,0 +1,73 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "UK Companies Overview",
+      "transformation": {
+        "fields": [
+          "companyName",
+          "companyNumber",
+          "companyStatus",
+          "companyType",
+          "incorporatedOn",
+          "registeredAddress",
+          "sicCodes",
+          "activeDirectors",
+          "officerCount",
+          "profileUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "companyName": {
+            "label": "Company",
+            "format": "text"
+          },
+          "companyNumber": {
+            "label": "Company Number",
+            "format": "text"
+          },
+          "companyStatus": {
+            "label": "Status",
+            "format": "text"
+          },
+          "companyType": {
+            "label": "Type",
+            "format": "text"
+          },
+          "incorporatedOn": {
+            "label": "Incorporated On",
+            "format": "text"
+          },
+          "registeredAddress": {
+            "label": "Registered Address",
+            "format": "text"
+          },
+          "sicCodes": {
+            "label": "SIC Codes",
+            "format": "text"
+          },
+          "activeDirectors": {
+            "label": "Active Directors",
+            "format": "text"
+          },
+          "officerCount": {
+            "label": "Officers",
+            "format": "number"
+          },
+          "profileUrl": {
+            "label": "Companies House Profile",
+            "format": "link"
+          },
+          "scrapedAt": {
+            "label": "Scraped At",
+            "format": "text"
+          }
+        }
+      }
+    }
+  }
+}

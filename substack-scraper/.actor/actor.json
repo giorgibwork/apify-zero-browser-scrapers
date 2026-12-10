@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "substack-scraper",
+  "title": "Substack Newsletter & Publication Scraper",
+  "description": "Fast zero-browser Substack scraper. Extract full newsletter post archives (title, subtitle, reactions, comments, restacks, word count, paywall status, author) OR discover Substack publications by keyword search. Built for media research, creator lead gen, Clay, and AI datasets.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 180,
+    "memoryMbytes": 256
+  },
+  "output": "./output_schema.json"
+}

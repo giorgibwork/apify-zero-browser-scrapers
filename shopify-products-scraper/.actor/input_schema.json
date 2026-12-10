@@ -1,0 +1,58 @@
+{
+  "title": "Shopify Products Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "storeUrls": {
+      "title": "Shopify Store URLs",
+      "type": "array",
+      "description": "List of Shopify store domains or URLs (e.g. https://www.allbirds.com).",
+      "editor": "stringList",
+      "default": [
+        "https://www.allbirds.com"
+      ],
+      "prefill": [
+        "https://www.allbirds.com"
+      ]
+    },
+    "collectionHandle": {
+      "title": "Collection Handle (Optional)",
+      "type": "string",
+      "description": "Optional Shopify collection slug to restrict extraction (e.g. mens-runners).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "maxItems": {
+      "title": "Max Products",
+      "type": "integer",
+      "description": "Maximum number of products to extract across all stores.",
+      "default": 25,
+      "minimum": 1,
+      "maximum": 10000
+    },
+    "includeVariants": {
+      "title": "Include Full Variant Array",
+      "type": "boolean",
+      "description": "Include per-variant SKU, price, compare-at price, and stock availability.",
+      "default": true
+    },
+    "onlyAvailable": {
+      "title": "In-Stock Products Only",
+      "type": "boolean",
+      "description": "Skip out-of-stock products.",
+      "default": false
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration",
+      "type": "object",
+      "description": "Optional proxy settings (usually not needed).",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      }
+    }
+  },
+  "required": [
+    "storeUrls"
+  ]
+}

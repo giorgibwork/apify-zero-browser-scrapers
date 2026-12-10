@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "UK Companies House Scraper Output",
+  "properties": {
+    "companies": {
+      "type": "string",
+      "title": "Extracted UK Companies",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

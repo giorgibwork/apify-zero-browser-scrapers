@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Substack Records",
+      "transformation": {
+        "fields": [
+          "recordType",
+          "publication",
+          "title",
+          "name",
+          "authorName",
+          "postDate",
+          "reactionsCount",
+          "commentsCount",
+          "audience",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "recordType": {
+            "label": "Type",
+            "format": "text"
+          },
+          "publication": {
+            "label": "Publication",
+            "format": "text"
+          },
+          "title": {
+            "label": "Post Title",
+            "format": "text"
+          },
+          "name": {
+            "label": "Newsletter Name",
+            "format": "text"
+          },
+          "authorName": {
+            "label": "Author",
+            "format": "text"
+          },
+          "postDate": {
+            "label": "Published",
+            "format": "text"
+          },
+          "reactionsCount": {
+            "label": "Likes",
+            "format": "number"
+          },
+          "commentsCount": {
+            "label": "Comments",
+            "format": "number"
+          },
+          "audience": {
+            "label": "Access",
+            "format": "text"
+          },
+          "url": {
+            "label": "URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

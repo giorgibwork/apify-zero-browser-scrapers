@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "UK Gov Tenders & Contracts Scraper Output",
+  "properties": {
+    "tenders": {
+      "type": "string",
+      "title": "Extracted UK Government Tenders",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

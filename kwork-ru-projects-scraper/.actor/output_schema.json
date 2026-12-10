@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Kwork.ru Projects & Budgets Scraper Output",
+  "properties": {
+    "projects": {
+      "type": "string",
+      "title": "Extracted Kwork Projects",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

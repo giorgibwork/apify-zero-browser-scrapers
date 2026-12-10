@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "GoodFirms B2B Agency Scraper Output",
+  "properties": {
+    "agencies": {
+      "type": "string",
+      "title": "Extracted B2B Agencies",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

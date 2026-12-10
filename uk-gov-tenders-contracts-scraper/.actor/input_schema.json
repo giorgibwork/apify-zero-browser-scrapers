@@ -1,0 +1,58 @@
+{
+  "title": "UK Gov Tenders & Contracts Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "source": {
+      "title": "Source",
+      "type": "string",
+      "description": "Which official UK OCDS API to scrape: both, Contracts Finder only, or Find a Tender only.",
+      "editor": "select",
+      "enum": [
+        "both",
+        "contracts_finder",
+        "find_a_tender"
+      ],
+      "enumTitles": [
+        "Both APIs",
+        "Contracts Finder",
+        "Find a Tender (high-value)"
+      ],
+      "prefill": "contracts_finder",
+      "default": "contracts_finder"
+    },
+    "keyword": {
+      "title": "Keyword Filter (optional)",
+      "type": "string",
+      "description": "Optional case-insensitive filter matched against tender title, description and buyer name (e.g. 'construction', 'cyber', 'cleaning'). Leave empty for all tenders.",
+      "editor": "textfield",
+      "prefill": "",
+      "default": ""
+    },
+    "publishedFrom": {
+      "title": "Published From (YYYY-MM-DD, optional)",
+      "type": "string",
+      "description": "Only tenders published on or after this date. Leave empty to auto-default to 14 days ago (UTC), so runs never go stale.",
+      "editor": "textfield",
+      "prefill": "",
+      "default": ""
+    },
+    "minValueGbp": {
+      "title": "Minimum Value GBP (optional)",
+      "type": "integer",
+      "description": "Only include tenders worth at least this many GBP. Leave 0 to include tenders of any value.",
+      "prefill": 0,
+      "default": 0,
+      "minimum": 0
+    },
+    "maxItems": {
+      "title": "Max Tenders to Extract",
+      "type": "integer",
+      "description": "Maximum number of tender records to return.",
+      "prefill": 10,
+      "default": 10,
+      "minimum": 1,
+      "maximum": 1000
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Polymarket & Kalshi Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "platforms": {
+      "title": "Platforms",
+      "type": "array",
+      "description": "Which prediction exchanges to query ('polymarket', 'kalshi').",
+      "editor": "stringList",
+      "default": [
+        "polymarket",
+        "kalshi"
+      ],
+      "prefill": [
+        "polymarket",
+        "kalshi"
+      ]
+    },
+    "query": {
+      "title": "Keyword Filter (Optional)",
+      "type": "string",
+      "description": "Filter markets containing this keyword (e.g. bitcoin, fed, election).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "activeOnly": {
+      "title": "Open / Active Markets Only",
+      "type": "boolean",
+      "default": true,
+      "description": "Only include currently open and active prediction markets."
+    },
+    "minVolumeUsd": {
+      "title": "Minimum Total Volume",
+      "type": "number",
+      "default": 0,
+      "description": "Skip markets with total volume below this threshold."
+    },
+    "maxItemsPerPlatform": {
+      "title": "Max Markets Per Platform",
+      "type": "integer",
+      "default": 20,
+      "minimum": 1,
+      "maximum": 2000,
+      "description": "Maximum number of markets to extract per selected exchange."
+    }
+  }
+}

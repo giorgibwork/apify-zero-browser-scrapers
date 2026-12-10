@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Prediction Markets Output",
+  "properties": {
+    "markets": {
+      "type": "string",
+      "title": "Normalized Markets",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

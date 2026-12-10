@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Live Prediction Markets",
+      "transformation": {
+        "fields": [
+          "platform",
+          "question",
+          "yesProbPct",
+          "yesPrice",
+          "spread",
+          "volume24hUsd",
+          "volumeTotalUsd",
+          "liquidityUsd",
+          "closeTime",
+          "url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "platform": {
+            "label": "Exchange",
+            "format": "text"
+          },
+          "question": {
+            "label": "Market Question",
+            "format": "text"
+          },
+          "yesProbPct": {
+            "label": "Yes %",
+            "format": "number"
+          },
+          "yesPrice": {
+            "label": "Yes Price",
+            "format": "number"
+          },
+          "spread": {
+            "label": "Spread",
+            "format": "number"
+          },
+          "volume24hUsd": {
+            "label": "24h Vol",
+            "format": "number"
+          },
+          "volumeTotalUsd": {
+            "label": "Total Vol",
+            "format": "number"
+          },
+          "liquidityUsd": {
+            "label": "Liquidity",
+            "format": "number"
+          },
+          "closeTime": {
+            "label": "Closes",
+            "format": "text"
+          },
+          "url": {
+            "label": "URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

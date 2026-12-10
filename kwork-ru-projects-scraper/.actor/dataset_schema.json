@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Kwork Buyer Projects",
+      "transformation": {
+        "fields": [
+          "title",
+          "budgetRub",
+          "maxBudgetRub",
+          "proposalsCount",
+          "viewsCount",
+          "timeLeft",
+          "buyerUsername",
+          "buyerCompletedOrders",
+          "createdAt",
+          "projectUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "title": {
+            "label": "Project Title",
+            "format": "text"
+          },
+          "budgetRub": {
+            "label": "Budget (RUB)",
+            "format": "number"
+          },
+          "maxBudgetRub": {
+            "label": "Max Budget (RUB)",
+            "format": "number"
+          },
+          "proposalsCount": {
+            "label": "Offers",
+            "format": "number"
+          },
+          "viewsCount": {
+            "label": "Views",
+            "format": "number"
+          },
+          "timeLeft": {
+            "label": "Time Left",
+            "format": "text"
+          },
+          "buyerUsername": {
+            "label": "Buyer",
+            "format": "text"
+          },
+          "buyerCompletedOrders": {
+            "label": "Buyer Orders",
+            "format": "number"
+          },
+          "createdAt": {
+            "label": "Created At",
+            "format": "text"
+          },
+          "projectUrl": {
+            "label": "Project Link",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Website Bug Audit & Lead Enricher Output",
+  "properties": {
+    "audits": {
+      "type": "string",
+      "title": "Website Bug Audits & Contacts",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

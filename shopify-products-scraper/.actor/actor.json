@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "shopify-products-scraper",
+  "title": "Shopify Products & Pricing Scraper (Fast HTTP)",
+  "description": "Ultra-fast zero-browser Shopify products scraper. Extracts full product catalog, prices, compare-at discounts, SKUs, variant availability, tags, vendor, and images from any Shopify store in seconds. Built for ecommerce monitoring, dropshipping, Clay, n8n, and Make.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 180,
+    "memoryMbytes": 256
+  },
+  "output": "./output_schema.json"
+}

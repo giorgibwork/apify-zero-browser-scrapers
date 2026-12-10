@@ -1,0 +1,51 @@
+{
+  "title": "Website Bug Audit & Lead Enricher Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Website URLs to Audit",
+      "type": "array",
+      "description": "Any list of website URLs (with or without https://). Each URL is audited for SSL, mobile, speed and conversion bugs and enriched with direct contacts from the homepage plus a /contact fallback.",
+      "editor": "stringList",
+      "prefill": [
+        "https://example.com",
+        "https://www.python.org",
+        "https://www.iana.org"
+      ],
+      "default": [
+        "https://example.com",
+        "https://www.python.org",
+        "https://www.iana.org"
+      ]
+    },
+    "checkContactPage": {
+      "title": "Fetch /contact Fallback",
+      "type": "boolean",
+      "description": "If no email is found on the homepage, fetch /contact once to harvest direct contacts.",
+      "default": true,
+      "prefill": true
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "How many URLs to audit in parallel.",
+      "default": 8,
+      "prefill": 8,
+      "minimum": 1,
+      "maximum": 25
+    },
+    "timeoutSeconds": {
+      "title": "Timeout per Request (seconds)",
+      "type": "integer",
+      "description": "Timeout for each HTTP request, including SSL fallback retries.",
+      "default": 10,
+      "prefill": 10,
+      "minimum": 3,
+      "maximum": 30
+    }
+  },
+  "required": [
+    "urls"
+  ]
+}

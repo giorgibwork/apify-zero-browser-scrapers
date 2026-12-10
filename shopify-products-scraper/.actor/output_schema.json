@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Shopify Products Output",
+  "properties": {
+    "products": {
+      "type": "string",
+      "title": "Extracted Shopify Products",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

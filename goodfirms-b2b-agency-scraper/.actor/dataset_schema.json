@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "B2B Agencies Overview",
+      "transformation": {
+        "fields": [
+          "agencyName",
+          "website",
+          "rating",
+          "reviewCount",
+          "hourlyRate",
+          "employees",
+          "foundedYear",
+          "location",
+          "verifiedBadge",
+          "profileUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "agencyName": {
+            "label": "Agency",
+            "format": "text"
+          },
+          "website": {
+            "label": "Website",
+            "format": "link"
+          },
+          "rating": {
+            "label": "Rating",
+            "format": "number"
+          },
+          "reviewCount": {
+            "label": "Reviews",
+            "format": "number"
+          },
+          "hourlyRate": {
+            "label": "Hourly Rate",
+            "format": "text"
+          },
+          "employees": {
+            "label": "Team Size",
+            "format": "text"
+          },
+          "foundedYear": {
+            "label": "Founded",
+            "format": "text"
+          },
+          "location": {
+            "label": "Location",
+            "format": "text"
+          },
+          "verifiedBadge": {
+            "label": "Badge",
+            "format": "text"
+          },
+          "profileUrl": {
+            "label": "GoodFirms Profile",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

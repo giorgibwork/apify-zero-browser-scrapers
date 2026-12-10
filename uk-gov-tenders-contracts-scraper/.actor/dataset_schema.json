@@ -1,0 +1,118 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "UK Government Tenders Overview",
+      "transformation": {
+        "fields": [
+          "ocid",
+          "noticeId",
+          "source",
+          "title",
+          "status",
+          "stage",
+          "buyerName",
+          "valueGbp",
+          "currency",
+          "publishedDate",
+          "deadlineDate",
+          "region",
+          "postcode",
+          "cpvCodes",
+          "contactName",
+          "contactEmail",
+          "contactPhone",
+          "descriptionSnippet",
+          "noticeUrl",
+          "scrapedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "ocid": {
+            "label": "OCID",
+            "format": "text"
+          },
+          "noticeId": {
+            "label": "Notice ID",
+            "format": "text"
+          },
+          "source": {
+            "label": "Source",
+            "format": "text"
+          },
+          "title": {
+            "label": "Title",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "stage": {
+            "label": "Stage",
+            "format": "text"
+          },
+          "buyerName": {
+            "label": "Buyer",
+            "format": "text"
+          },
+          "valueGbp": {
+            "label": "Value (GBP)",
+            "format": "number"
+          },
+          "currency": {
+            "label": "Currency",
+            "format": "text"
+          },
+          "publishedDate": {
+            "label": "Published",
+            "format": "date"
+          },
+          "deadlineDate": {
+            "label": "Deadline",
+            "format": "date"
+          },
+          "region": {
+            "label": "Region",
+            "format": "text"
+          },
+          "postcode": {
+            "label": "Postcode",
+            "format": "text"
+          },
+          "cpvCodes": {
+            "label": "CPV Codes",
+            "format": "text"
+          },
+          "contactName": {
+            "label": "Contact Name",
+            "format": "text"
+          },
+          "contactEmail": {
+            "label": "Contact Email",
+            "format": "email"
+          },
+          "contactPhone": {
+            "label": "Contact Phone",
+            "format": "text"
+          },
+          "descriptionSnippet": {
+            "label": "Description",
+            "format": "text"
+          },
+          "noticeUrl": {
+            "label": "Notice URL",
+            "format": "link"
+          },
+          "scrapedAt": {
+            "label": "Scraped At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

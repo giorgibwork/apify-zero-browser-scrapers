@@ -1,0 +1,59 @@
+{
+  "title": "GoodFirms B2B Agency Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "startUrls": {
+      "title": "GoodFirms Directory URLs",
+      "type": "array",
+      "description": "One or more GoodFirms category/directory URLs (e.g., web development, digital marketing, AI development, SEO agencies).",
+      "editor": "requestListSources",
+      "prefill": [
+        {
+          "url": "https://www.goodfirms.co/companies/web-development-agency"
+        }
+      ],
+      "default": [
+        {
+          "url": "https://www.goodfirms.co/companies/web-development-agency"
+        }
+      ]
+    },
+    "maxItems": {
+      "title": "Max Agencies to Extract",
+      "type": "integer",
+      "description": "Maximum number of B2B agency records to return.",
+      "default": 5,
+      "prefill": 5,
+      "minimum": 1,
+      "maximum": 5000
+    },
+    "minRating": {
+      "title": "Minimum Rating Filter",
+      "type": "number",
+      "description": "Optional minimum star rating (0 to 5). Leave 0 to include all agencies.",
+      "default": 0,
+      "minimum": 0,
+      "maximum": 5
+    },
+    "locationFilter": {
+      "title": "Location Filter (substring)",
+      "type": "string",
+      "description": "Optional case-insensitive substring filter on agency location (e.g. 'United Kingdom', 'London', 'United States').",
+      "editor": "textfield",
+      "default": ""
+    },
+    "proxyConfiguration": {
+      "title": "Proxy Configuration (Optional)",
+      "type": "object",
+      "description": "Not required for standard runs. Optionally enable Apify Proxy for high-volume multi-page crawls.",
+      "editor": "proxy",
+      "default": {
+        "useApifyProxy": false
+      }
+    }
+  },
+  "required": [
+    "startUrls"
+  ]
+}
