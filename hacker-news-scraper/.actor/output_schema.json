@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Hacker News Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Hacker News Items",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

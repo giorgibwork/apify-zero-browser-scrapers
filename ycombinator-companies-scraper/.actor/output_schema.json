@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "YC Companies Output",
+  "properties": {
+    "companies": {
+      "type": "string",
+      "title": "YC Companies",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

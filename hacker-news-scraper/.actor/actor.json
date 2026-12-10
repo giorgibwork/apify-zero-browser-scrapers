@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "hacker-news-scraper",
+  "title": "Hacker News Stories, Show HN, Jobs & Comments Scraper",
+  "description": "Ultra-fast zero-browser Hacker News scraper powered by the official HN Algolia API. Extract stories, Show HN launches, Ask HN threads, Who is Hiring job comments, points, authors, and URLs in ~2 seconds.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile",
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 120,
+    "memoryMbytes": 256
+  },
+  "output": "./output_schema.json"
+}

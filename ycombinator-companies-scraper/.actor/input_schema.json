@@ -1,0 +1,55 @@
+{
+  "title": "Y Combinator Companies Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Keyword Filter",
+      "type": "string",
+      "description": "Optional keyword to match company name, description, or tags (e.g. ai, fintech, devtools).",
+      "editor": "textfield",
+      "default": "ai"
+    },
+    "batch": {
+      "title": "YC Batch (Optional)",
+      "type": "string",
+      "description": "Filter by YC batch (e.g. W25, S25, F25, W26).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "industry": {
+      "title": "Industry / Tag (Optional)",
+      "type": "string",
+      "description": "Filter by industry or tag (e.g. B2B, Healthcare, Fintech).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "hiringOnly": {
+      "title": "Hiring Companies Only",
+      "type": "boolean",
+      "description": "Only return YC companies actively hiring.",
+      "default": true
+    },
+    "topOnly": {
+      "title": "Top YC Companies Only",
+      "type": "boolean",
+      "description": "Only return official YC Top Companies list.",
+      "default": false
+    },
+    "status": {
+      "title": "Company Status (Optional)",
+      "type": "string",
+      "description": "Optional status filter (Active, Acquired, Public, Inactive).",
+      "editor": "textfield",
+      "default": ""
+    },
+    "maxItems": {
+      "title": "Max Companies",
+      "type": "integer",
+      "description": "Maximum number of YC companies to extract.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 6000
+    }
+  }
+}

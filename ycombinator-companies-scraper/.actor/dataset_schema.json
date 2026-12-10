@@ -1,0 +1,63 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "YC Companies",
+      "transformation": {
+        "fields": [
+          "name",
+          "batch",
+          "status",
+          "industry",
+          "teamSize",
+          "isHiring",
+          "website",
+          "oneLiner",
+          "ycUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "name": {
+            "label": "Company",
+            "format": "text"
+          },
+          "batch": {
+            "label": "Batch",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "industry": {
+            "label": "Industry",
+            "format": "text"
+          },
+          "teamSize": {
+            "label": "Team",
+            "format": "number"
+          },
+          "isHiring": {
+            "label": "Hiring",
+            "format": "boolean"
+          },
+          "website": {
+            "label": "Website",
+            "format": "link"
+          },
+          "oneLiner": {
+            "label": "One-Liner",
+            "format": "text"
+          },
+          "ycUrl": {
+            "label": "YC Profile",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

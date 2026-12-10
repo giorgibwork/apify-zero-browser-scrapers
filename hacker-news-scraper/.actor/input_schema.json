@@ -1,0 +1,55 @@
+{
+  "title": "Hacker News Scraper Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "query": {
+      "title": "Search Query",
+      "type": "string",
+      "description": "Keyword to search across Hacker News stories or comments (leave empty for latest feed).",
+      "editor": "textfield",
+      "default": "AI"
+    },
+    "tags": {
+      "title": "HN Tag Filter",
+      "type": "string",
+      "description": "Algolia HN tag filter: 'story', 'show_hn', 'ask_hn', 'job', 'comment', or 'front_page'.",
+      "editor": "select",
+      "enum": [
+        "story",
+        "show_hn",
+        "ask_hn",
+        "job",
+        "comment",
+        "front_page"
+      ],
+      "default": "story"
+    },
+    "sortBy": {
+      "title": "Sort Order",
+      "type": "string",
+      "description": "Sort by newest ('date') or relevance ('relevance').",
+      "editor": "select",
+      "enum": [
+        "date",
+        "relevance"
+      ],
+      "default": "date"
+    },
+    "minPoints": {
+      "title": "Minimum Points",
+      "type": "integer",
+      "description": "Only return stories with at least this many upvotes.",
+      "default": 0,
+      "minimum": 0
+    },
+    "maxItems": {
+      "title": "Max Items",
+      "type": "integer",
+      "description": "Maximum number of Hacker News items to extract.",
+      "default": 30,
+      "minimum": 1,
+      "maximum": 2000
+    }
+  }
+}
