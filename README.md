@@ -2,7 +2,7 @@
 
 Lightweight (`256 MB` RAM), zero-browser Python Apify Actors built for **Clay, n8n, Make, AI agents, and high-throughput data pipelines**. Every Actor uses native HTTP/2 + official/public JSON endpoints — **no Playwright/Puppeteer overhead, no proxy bloat, ~2–5 second runs**.
 
-## Live Actors on Apify Store (`PAY_PER_EVENT`)
+## Public Actors on Apify Store (all deployed & public; `PAY_PER_EVENT` monetization pending enablement — verified live 2026-12-11: 10 actors public, 1-3 test runs each, pricing not yet set)
 
 | Actor | Target & Use Case | Avg Run | Store Link |
 |---|---|---|---|
